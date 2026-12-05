@@ -1,0 +1,15 @@
+oldies:
+  BTC: Bitcoin
+  ETH: Ethereum
+  BNB: BNB
+  XRP: XRP
+newbies:
+  SOL: Solana
+  TRX: TRON
+  ZEC: Zcash
+memes:
+  DOGE: Dogecoin
+  SHIB: Shiba Inu
+tokens:
+  LINK: Chainlink
+  HYPE: Hyperliquid

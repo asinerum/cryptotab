@@ -1,0 +1,26 @@
+oldies:
+- symb: BTC
+  name: Bitcoin
+- symb: ETH
+  name: Ethereum
+- symb: BNB
+  name: BNB
+- symb: XRP
+  name: XRP
+newbies:
+- symb: SOL
+  name: Solana
+- symb: TRX
+  name: TRON
+- symb: ZEC
+  name: Zcash
+memes:
+- symb: DOGE
+  name: Dogecoin
+- symb: SHIB
+  name: Shiba Inu
+tokens:
+- symb: LINK
+  name: Chainlink
+- symb: HYPE
+  name: Hyperliquid
